@@ -4,28 +4,34 @@ This report is my masters thesis on the *S*-Matrix Bootstrap which is a method o
 
 ## Overview
 
-The *S*-matrix is a mathematical object that relates incoming particle states to outgoing particle states following some scattering process. In essence it is an array of complex numbers that encodes the likelihood of all the ways some quantum particles can scatter off each other. Usually one would derive the *S*-matrix from the equations that describe a quantum field. However this approach fails if the quantum field is too strongly self-interacting, and in most cases the quantum field theory might be unknown or might not even exist. The hope of *S*-matrix theory is to calculate the *S*-matrix directly by only considering the physical constraints that it should obey, without needing a quantum field theory in the first place.
+The *S*-matrix is a mathematical object that relates incoming particle states to outgoing particle states following some scattering process. In essence it is an array of complex numbers that encodes the likelihood of all the ways some quantum particles can scatter off each other. Usually one would derive the *S*-matrix from the equations that describe a quantum field. However this approach fails when the quantum field is too strongly self-interacting (or *coupled*), and in most cases the equations might be unknown or might not even exist. The hope of *S*-matrix theory is to calculate the *S*-matrix directly by only considering the physical constraints that it should obey, without needing a quantum field theory in the first place.
 
 ### Physical constraints
 
 For an *S*-matrix to describe a realistic particle scattering it must obey some key physical principles, which can be translated into mathematical constraints.
 
-- **The conservation of momentum:** the total momentum of a scattering process should stay constant at any moment in time.
+- **The conservation of momentum:** the total momentum of a scattering process should stay constant at any moment in time. As we are considering the *S*-matrix for the elastic scattering of two identical particles restricted to only one spatial dimension (i.e. a line), the conservation of momentum implies that the *S*-matrix depends only on the total centre of mass-energy of the system.
 
 - **The conservation of probability:** the total probability of different outcomes of a particle scattering can never be greater than certainty, or 100%. Mathematically, this means that the *S*-matrix is a *unitary* matrix.
   
-- **Causality:** causes must precede their effects. Mathematically this forces the *S*-matrix to be *analytic*. *Analycity* is a nice property of complex functions that allows us to use powerful tools of complex analysis. From the analycity of the *S*-matrix one can find *dispersion relations* which are a key tool of the numerical bootstrap method.
+- **Causality:** causes must precede their effects. Mathematically this forces the *S*-matrix to be *analytic*. *Analyticity* is a nice property of complex functions that allows us to use powerful tools of complex analysis. From the analyticity of the *S*-matrix one can find *dispersion relations* which are a key tool of the numerical bootstrap method.
   
 - **Crossing symmetry:** an antiparticle moving forwards in time looks exactly the same as its anti-partner moving backwards in time. Mathematically this means that several different physical scattering processes are in fact described by single analytic function via analytic continuation.
 
-""""""The central question: *the space of functions satisfying all of these is a convex set. What does it look like? Which corners and boundaries are physically realised?* Studying that space gives you rigorous, non-perturbative bounds, and sometimes it singles out known theories (e.g. the boundary of the allowed region can be saturated by integrable models in 2D, or by the pion S-matrix in the "pion bootstrap" in 4D).""""""""
+- **Lorentz invariance:** the scattering must obey the space-time symmetries of special relativity.
 
-### Branch cuts, poles, and residues
+So how can we find the set of all the functions that satisfy these constraints? What are it's boundaries? And where can we find the quantum field theories that we already know?
 
-### Simplifying the setting of the problem
+### Translating physics to mathematics
 
-We consider the *S*-matrix for the elastic scattering of two identical particles restricted to only one spatial dimension (i.e. a line), which means the *S*-matrix is a function that depends only on the total centre of mass-energy of the system.
+The dispersion relation allows us to relate the key aspects of the physical scattering process to the analytic structure of the *S*-matrix interpreted as a complex function. Physically we are considering a two particle scattering of identical particles, where the scattering is mediated by some unknown exchange particles who's coupling strength and mass depend on the underlying properties of the quantum field. Mathematically, the exchange particles are related poles in the scattering amplitude. The coupling strength of the exchange particles is encoded by the magnitude of the poles' residue, whereas the location of the poles encode the mass.
 
 ### The numerical "bootstrap" or optimization
 
-Taking these facts together, we can interpret the analytic structure of the two particle scattering amplitude. The dispersion relation
+The dispersion relation lets us build a candidate *S*-matrix from a few ingredients: the masses and coupling strengths of the exchange particles, the value of the *S*-matrix at very high energies, and an unknown function describing what happens when there is enough energy to create new particles. By construction, every candidate is analytic and crossing symmetric.
+
+The remaining challenge is that the unknown function could take infinitely many forms. To handle this on a computer, we approximate it by its values at a finite number of energies, joined together by simple curves. We then ask a numerical optimizer a question such as: *given these particle masses, how strongly can the particles possibly interact without probabilities ever exceeding 100%?*
+
+Repeating this for different masses traces out a boundary. Theories obeying our assumptions must lie within it, while anything outside is ruled out. Remarkably, some well-known theories sit right on the edge. For example, in certain mass ranges the optimizer recovers the *S*-matrix of the lightest "breather" (a bound state) in the sine-Gordon model, without ever being told the equations of that theory.
+
+The name "bootstrap" comes from the idea of pulling yourself up by your own bootstraps. We learn about a theory purely from the requirement that it be self-consistent.
