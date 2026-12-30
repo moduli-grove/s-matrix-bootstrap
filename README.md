@@ -4,7 +4,9 @@ This report is my masters thesis on the *S*-Matrix Bootstrap which is a method o
 
 ## Overview
 
-The *S*-matrix is a mathematical object that relates incoming particle states to outgoing particle states following some scattering process. In essence it is an array of complex numbers that encode the likelihood of every way some quantum particles can scatter off each other. It is of central importance since scattering in high energy particle accelerators is the only way to directly observe fundamental physics. Usually one would derive the *S*-matrix from the equations that describe a quantum field. However this approach fails when the quantum field is too strong, and in most cases the equations might be unknown or might not even exist. The hope of *S*-matrix theory is to calculate the *S*-matrix directly by only considering the physical constraints that it should obey, without needing a quantum field theory in the first place. In this thesis we consider the scattering of two identical particles in a single spatial dimension.
+The *S*-matrix is a mathematical object that relates incoming particle states to outgoing particle states following some scattering process. In essence it is an array of complex numbers that encode the likelihood of every way some quantum particles can scatter off each other. It is of central importance since scattering in high energy particle accelerators is the only way to directly observe fundamental physics.
+
+Usually one would derive the *S*-matrix from the equations that describe a quantum field. However this approach fails when the quantum field is too strong, and in most cases the equations might be unknown or might not even exist. The hope of *S*-matrix theory is to calculate the *S*-matrix directly by only considering the physical constraints that it should obey, without needing a quantum field theory in the first place. In this thesis we consider the scattering of two identical particles in a single spatial dimension.
 
 ### Physical constraints
 
