@@ -4,21 +4,21 @@ This report is my masters thesis on the *S*-Matrix Bootstrap which is a method o
 
 ## Overview
 
-The *S*-matrix is a mathematical object that relates incoming particle states to outgoing particle states following some scattering process. In essence it is an array of complex numbers that encodes the likelihood of all the ways some quantum particles can scatter off each other. Usually one would derive the *S*-matrix from the equations that describe a quantum field. However this approach fails when the quantum field is too strongly self-interacting (or *coupled*), and in most cases the equations might be unknown or might not even exist. The hope of *S*-matrix theory is to calculate the *S*-matrix directly by only considering the physical constraints that it should obey, without needing a quantum field theory in the first place.
+The *S*-matrix is a mathematical object that relates incoming particle states to outgoing particle states following some scattering process. In essence it is an array of complex numbers that encode the likelihood of every way some quantum particles can scatter off each other. It is of central importance since scattering within high energy particle accelerators is the only way to directly observe fundamental physics. Usually one would derive the *S*-matrix from the equations that describe a quantum field. However this approach fails when the quantum field is too strong, and in most cases the equations might be unknown or might not even exist. The hope of *S*-matrix theory is to calculate the *S*-matrix directly by only considering the physical constraints that it should obey, without needing a quantum field theory in the first place. In this thesis we consider the scattering of two identical particles in a single spatial dimension.
 
 ### Physical constraints
 
 For an *S*-matrix to describe a realistic particle scattering it must obey some key physical principles, which can be translated into mathematical constraints.
 
-- **The conservation of momentum:** the total momentum of a scattering process should stay constant at any moment in time. As we are considering the *S*-matrix for the elastic scattering of two identical particles restricted to only one spatial dimension (i.e. a line), the conservation of momentum implies that the *S*-matrix depends only on the total centre of mass-energy of the system.
+- **Lorentz invariance:** the scattering must obey the space-time symmetries of special relativity.
+
+- **The conservation of momentum:** the total momentum of a scattering process should stay constant at any moment in time. For the scattering of two identical particles restricted to one spatial dimension (i.e. a line), the conservation of momentum along with *lorentz invariance* forces the *S*-matrix to depend only on a single variable: the total center of mass.
 
 - **The conservation of probability:** the total probability of different outcomes of a particle scattering can never be greater than certainty, or 100%. Mathematically, this means that the *S*-matrix is a *unitary* matrix.
   
 - **Causality:** causes must precede their effects. Mathematically this forces the *S*-matrix to be *analytic*. *Analyticity* is a nice property of complex functions that allows us to use powerful tools of complex analysis. From the analyticity of the *S*-matrix one can find *dispersion relations* which are a key tool of the numerical bootstrap method.
   
-- **Crossing symmetry:** an antiparticle moving forwards in time looks exactly the same as its anti-partner moving backwards in time. Mathematically this means that several different physical scattering processes are in fact described by single analytic function via analytic continuation.
-
-- **Lorentz invariance:** the scattering must obey the space-time symmetries of special relativity.
+- **Crossing symmetry:** an antiparticle moving forwards in time looks exactly the same as its anti-partner moving backwards in time. Mathematically this means that several different physical scattering processes are in fact described by single analytic function via *analytic continuation*.
 
 So how can we find the set of all the functions that satisfy these constraints? What are it's boundaries? And where can we find the quantum field theories that we already know?
 
