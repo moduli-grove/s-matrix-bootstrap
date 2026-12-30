@@ -33,7 +33,7 @@ Through the dispersion relation, we see that every exchange particle manifests a
 --->
 
 <p align="center">
-  <img src="cropped_poles.png" alt="Two poles at z=1 and z=3" width="200">
+  <img src="cropped_poles.png" alt="Two poles at z=1 and z=3" width="350">
 </p>
 
 ### The numerical "bootstrap" or optimization
