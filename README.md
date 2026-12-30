@@ -40,4 +40,4 @@ Through the dispersion relation, we see that every exchange particle manifests a
 
 The location of the *pole* encodes the mass of the associated exchange particle while the *residue* of the pole encodes the exchange particles' *coupling* or how strongly it interacts.
 
-### The numerical "bootstrap" or optimization
+### The "bootstrap"
