@@ -28,6 +28,8 @@ The dispersion relation allows us to relate the key aspects of the physical scat
 
 Through the dispersion relation, we see that every exchange particle manifests as *poles* of the scattering amplitude, which are singularities in the complex function where the value blows up to infinity. The location of the *pole* encodes the mass of the exchange particle while the *residue* of the pole encodes the exchange particles *coupling* or how strongly it interacts.
 
+![Two poles at z=1 and z=3](cropped_poles.png.png)
+
 ### The numerical "bootstrap" or optimization
 
 The dispersion relation lets us build a candidate *S*-matrix from a few ingredients: the masses and coupling strengths of the exchange particles, the value of the *S*-matrix at very high energies, and an unknown function describing what happens when there is enough energy to create new particles. By construction, every candidate is analytic and crossing symmetric.
