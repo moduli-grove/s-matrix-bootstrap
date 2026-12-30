@@ -24,7 +24,9 @@ So how can we find the set of all the functions that satisfy these constraints? 
 
 ### Translating physics to mathematics
 
-The dispersion relation allows us to relate the key aspects of the physical scattering process to the analytic structure of the *S*-matrix interpreted as a complex function. Physically we are considering a two particle scattering of identical particles, where the scattering is mediated by some unknown exchange particles who's coupling strength and mass depend on the underlying properties of the quantum field. Mathematically, the exchange particles are related poles in the scattering amplitude. The coupling strength of the exchange particles is encoded by the magnitude of the poles' residue, whereas the location of the poles encode the mass.
+The dispersion relation allows us to relate the key aspects of the physical scattering process to the analytic structure of the *S*-matrix. Physically we are considering the scattering of two identical particles, where the scattering is mediated by some unknown *exchange* particles who's mass and behavior depend on the underlying quantum field.
+
+Through the dispersion relation, we see that every exchange particle manifests as *poles* of the scattering amplitude, which are singularities in the complex function where the value blows up to infinity. The location of the *pole* encodes the mass of the exchange particle while the *residue* of the pole encodes the exchange particles *coupling* or how strongly it interacts.
 
 ### The numerical "bootstrap" or optimization
 
