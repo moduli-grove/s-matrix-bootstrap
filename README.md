@@ -28,7 +28,7 @@ So how can we find the set of all the functions that satisfy these constraints? 
 
 The dispersion relation allows us to relate the key aspects of the physical scattering process to the analytic structure of the *S*-matrix. Physically we are considering the scattering of two identical particles, where the scattering is mediated by some unknown exchange particles whose mass and behavior depend on the underlying quantum field.
 
-Through the dispersion relation, we see that every exchange particle manifests as *poles* of the scattering amplitude, which are singularities in the complex function where the value blows up to infinity.
+Through the dispersion relation, we see that every exchange particle manifests as *poles* of the scattering amplitude, or singularities in the complex function where the value blows up to infinity.
 
 <!--
 ![Two poles at z=1 and z=3](cropped_poles.png)
@@ -38,6 +38,18 @@ Through the dispersion relation, we see that every exchange particle manifests a
   <img src="cropped_poles.png" alt="Two poles at z=1 and z=3" width="350">
 </p>
 
-The location of the *pole* encodes the mass of the associated exchange particle while the *residue* of the pole encodes the exchange particles' *coupling* or how strongly it interacts.
+The location of the pole encodes the mass of the associated exchange particle while the *residue* of the pole encodes the exchange particles' *coupling* or how strongly it interacts.
+
+<!-- explain poles and branch cuts in more detail? -->
+<!-- explain branch cut and the two particle threshold -->
+
+For a given spectrum of masses of exchange particles, the coupling strength of the lightest exchange particle must be weak enough that it cannot produce new particle states, violating the assumption of an elastic two particle scattering.
+
+<!-- is this the reason or lighter than twicce the mass of external particles means it cannot violate elastic two particle scattering? check remarkable notes or pdf? -->
 
 ### The "bootstrap"
+
+<!-- constraints --?
+<!-- linear splice approximation -->
+
+### Results
